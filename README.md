@@ -11,4 +11,4 @@ A compilation of React Native examples for the course DCIT 26 - Application Deve
 - [Oyardo_Lab7](https://snack.expo.dev/@marianne6/oyardo_lab7)
 
 ## Members (BSCS 3-3)
-Bustaleño, Jayson M.
+Oyardo, Marianne Kaye C.
